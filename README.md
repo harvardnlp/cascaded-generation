@@ -5,6 +5,10 @@
 
 Here we provide code to reproduce our results. We provide all training data and training scripts, as well as all pretrained models used in our paper with generation logs. Our code is built on top of [fairseq](https://github.com/pytorch/fairseq) and [pytorch-struct](https://github.com/harvardnlp/pytorch-struct).
 
+## Method and related research
+
+[Cascaded Text Generation with Markov Transformers](https://arxiv.org/abs/2006.01112) (NeurIPS 2020) uses a single Markov Transformer to parameterize a cascade of increasingly higher-order conditional random fields for parallel text generation. The [structured decoding guide](https://yuntiandeng.com/research/structured-decoding/) explains higher-order CRFs, parallel max-marginal pruning, and their connections to joint diffusion decoding and candidate lattices.
+
 ## Prerequisites
 
 * [Pytorch](https://pytorch.org/get-started/locally/)
